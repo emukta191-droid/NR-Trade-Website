@@ -6,8 +6,12 @@ import { site } from '@/lib/site';
 export const metadata = { title: 'About', description: 'Who runs NR Trade Corporation, and how we help you check a car before you buy.' };
 
 const team = [
-  { name: 'Md. Rasedul Alam', role: 'Manager', initials: 'RA' },
-  { name: 'Ahamed Mejbah Shamol', role: '', photo: '/images/team/shamol.webp' },
+  { name: 'Md. Rasedul Alam', role: 'Managing Director', photo: '/images/team/rasedul.webp' },
+  {
+    name: 'Ahmed Mejbah Shamol',
+    role: 'Automotive Presenter & Customer Relations Executive\nDepartment: Sales & Digital',
+    photo: '/images/team/shamol.webp',
+  },
 ];
 const checks = [
   ['Body and paint', 'Look at every panel in daylight, inside and out.'],
